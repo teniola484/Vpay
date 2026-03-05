@@ -1,0 +1,121 @@
+.parent-div {
+    position: absolute;
+    /* background-color: #ffffff; */
+    background: linear-gradient(To bottom, rgb(226, 170, 170) , white );
+    background-size: cover;
+    height: 100%;
+    width: 100%;
+    top: 0;
+    left: 0;
+}
+.head {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 13%;
+    display: flex;
+    align-items: center;
+}
+.logo {
+    position: absolute;
+    top: 23%;
+    left: 2%;
+}
+.merch {
+    position: absolute;
+    left: 20%;
+    top: 5px;
+    text-shadow: 0px 0px 10px blue;
+    color: rgb(0, 0, 0);
+    font-family: poppins regular;
+}
+.cash {
+    position: absolute;
+    left: 28%;
+    top: 5px;
+    color: rgb(0, 0, 0);
+    font-family: poppins regular;
+}
+.dev {
+    position: absolute;
+    left: 35%;
+    top: 5px;
+    color: rgb(0, 0, 0);
+    font-family: poppins regular;
+}
+.login {
+    position: absolute;
+    left: 44%;
+    top: 5px;
+    color: rgb(0, 0, 0);
+    font-family: poppins regular;
+}
+.login-btn {
+    position: absolute;
+    left: 83%;
+    top: 15px;
+    background-color: #ff1111;
+    border-radius: 4px;
+    color: #ffffff;
+    box-shadow: 0px 0px 50px black;
+
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-family: poppins regular;
+}
+.left {
+    position: absolute;
+    width: 50%;
+    height: 87%;
+    top: 13%;
+}
+.h1 {
+    position: absolute;
+    top: 10%;
+    left: 10%;
+    color: rgb(158, 1, 1);
+    font-family: poppins medium;
+    font-size: 50px;
+    line-height: 60px;
+}
+.txt{
+    position: absolute;
+    top: 55%;
+    left: 10%;
+    font-family: poppins light;
+}
+.Create-account{
+    position: absolute;
+    left: 10%;
+    top: 78%;
+    background-color: #ff1111;
+    border-radius: 4px;
+    color: #ffffff;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-family: poppins regular;
+}
+.get{
+    position: absolute;
+    text-decoration: none;
+    left: 47%;
+    top: 79.3%;
+    color: #ff3b3b;
+    font-family: poppins medium;
+}
+.right{
+    position: absolute;
+    height: 87%;
+    top: 13%;
+    width: 60%;
+    left: 40%;
+    
+}
+.img{
+    position: absolute;
+    width: 60%;
+    top: 10%;
+}
